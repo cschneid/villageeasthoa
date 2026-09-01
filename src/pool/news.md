@@ -8,12 +8,21 @@ permalink: /pool/news/
 
 ## 2026 Pool Season
 
-**Pool Opens:** Monday, May 25
+**Pool Opened:** Monday, May 25
 **Last Day:** Monday, September 7
+
+### Current Hours (End of Season)
+
+Now that school is back in session, our lifeguards — who are high school students — are not available until after school lets out. Weekday opening has moved back for the remainder of the season:
+
+- **Monday–Friday:** 5:00 PM – 8:00 PM
+- **Saturday–Sunday:** 11:00 AM – 8:00 PM
+
+Weekend hours are unchanged. Thanks for your patience with our guards' school schedules.
 
 ### Summer Hours
 
-Monday–Sunday: **11:00 AM – 8:00 PM**
+For most of the season, the pool is open **Monday–Sunday, 11:00 AM – 8:00 PM**.
 
 ## Pool Tags
 
