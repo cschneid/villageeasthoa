@@ -4,7 +4,16 @@ title: Events
 permalink: /events/
 ---
 
-# Events — Summer 2026
+# Events
+
+## 2027 Annual Meeting
+**Tuesday, January 26, 2027 · 6:30 PM** — C.B. & Potts, 1441 E. Horsetooth Road, Fort Collins
+
+The HOA's yearly meeting for all homeowners.
+
+---
+
+# Summer 2026
 
 ## Neighborhood Picnic
 **Friday, June 12 · 6:00 PM – 7:30 PM** — at the pool
