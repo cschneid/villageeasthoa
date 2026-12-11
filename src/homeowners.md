@@ -17,7 +17,7 @@ The board meets the **3rd Monday of each month at 6pm**.
 
 - Payment deadline: **January**
 - Late fees assessed after **March 1st**
-- Annual statement arrives with the winter newsletter
+- Annual statement arrives with the winter newsletter — [Winter 2026–2027 Newsletter & dues statement (PDF)](/static/pdfs/newsletters/Winter-2026-2027-Newsletter.pdf)
 
 ### Dues cover:
 
