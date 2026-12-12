@@ -11,5 +11,3 @@ permalink: /events/
 
 The HOA's yearly meeting for all homeowners.
 
-**Note:** the meeting has moved to **Tuesday** to avoid the college football championship game on Monday. The printed newsletter lists Monday, January 25. Please plan for Tuesday, January 26.
-
